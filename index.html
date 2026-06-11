@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Jejak Mimpi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #1a0f1a, #0f0f0f);
+    color: white;
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    gap: 20px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 20, 147, 0.2);
+}
+
+.cover img {
+    width: 220px;
+    border-radius: 10px;
+}
+
+.profile {
+    margin-top: 15px;
+    background: #111;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.profile h3 {
+    color: #ff4da6;
+}
+
+.profile p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.info h1 {
+    color: #ff4da6;
+}
+
+.tags {
+    margin: 10px 0 20px 0;
+}
+
+.tag {
+    display: inline-block;
+    background: #333;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin-right: 5px;
+    font-size: 12px;
+}
+
+.sinopsis {
+    margin-top: 10px;
+    background: rgba(255,255,255,0.03);
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.sinopsis b {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.btn {
+    margin-top: 15px;
+    display: inline-block;
+    padding: 10px 15px;
+    background: #ff4da6;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.slide {
+    display: none;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+    border: 3px solid #ff4da6;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.controls {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: linear-gradient(45deg, #ff4da6, #ff1493);
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.footer {
+    margin-top: 15px;
+    padding: 15px;
+    background: #111;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.footer h3 {
+    color: #ff4da6;
+    margin-bottom: 10px;
+}
+
+.socials {
+    margin-bottom: 10px;
+}
+
+.socials a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 12px;
+    background: #1a1a1a;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background: #ff4da6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div>
+            <div class="cover">
+                <img src="cover.png" alt="Cover">
+            </div>
+
+            <div class="profile">
+                <h3>Halo semuanya!</h3>
+                <p>Selamat datang di website komik digital saya</p>
+                <p><b>Nama:</b> Nad Rotul Imaniyah</p>
+                <p><b>NPM:</b> 2413025045</p>
+                <p><b>Prodi:</b> Pendidikan Teknologi Informasi</p>
+            </div>
+        </div>
+
+        <div class="info">
+            <h1>Jejak Mimpi</h1>
+
+            <div class="tags">
+                <span class="tag">Edukasi</span>
+                <span class="tag">Motivasi</span>
+                <span class="tag">School Life</span>
+            </div>
+
+            <div class="sinopsis">
+                <b>Sinopsis</b>
+
+                Komik ini menceritakan tentang Rena, seorang siswi kelas 12 SMA yang memiliki mimpi besar
+                untuk masuk STEI K di Institut Teknologi Bandung. Di tengah keterbatasan kemampuan dan rasa
+                tidak percaya diri, Rena harus menghadapi berbagai tantangan dalam belajar dunia IT.
+
+                <br><br>
+
+                Meski bukan yang paling pintar, Rena terus berusaha dan tidak menyerah. Bersama teman-temannya
+                dan bimbingan gurunya, ia belajar bahwa kesuksesan bukan tentang menjadi yang terbaik, tetapi
+                tentang ketekunan dan keberanian untuk terus mencoba.
+
+                <br><br>
+
+                Sebuah kisah perjuangan, harapan, dan semangat pantang menyerah.
+            </div>
+
+            <div class="controls">
+                <button onclick="startRead()">Mulai Baca</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="comicSection" style="display:none;">
+
+        <!-- Komik 1 -->
+        <div class="slide active">
+            <img src="komik 1.png" alt="Komik 1">
+        </div>
+
+        <!-- Komik 2 + Lanjutan -->
+        <div class="slide">
+            <img src="komik 2.png" alt="Komik 2">
+            <img src="lanjutan komik 2.png" alt="Lanjutan Komik 2">
+        </div>
+
+        <!-- Komik 3 -->
+        <div class="slide">
+            <img src="komik 3.png" alt="Komik 3">
+        </div>
+
+        <div class="controls">
+            <button onclick="prevSlide()">⟵ Sebelumnya</button>
+            <button onclick="nextSlide()">Selanjutnya ⟶</button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    <h3>Hubungi Saya</h3>
+
+<div class="socials">
+    <a href="https://www.instagram.com/im_ashineyy?igsh=aHlkNjZnaWs4and1" target="_blank">
+        <img src="instagram.jpg" alt="Instagram" width="22" height="22" style="vertical-align:middle; margin-right:6px; border-radius:4px;">
+        Instagram
+    </a>
+    <a href="https://www.tiktok.com/@rennn__001?_r=1&_t=ZS-977ZEOOgj93" target="_blank">
+        <img src="tiktok.jpg" alt="TikTok" width="22" height="22" style="vertical-align:middle; margin-right:6px; border-radius:4px;">
+        TikTok
+    </a>
+    <a href="https://www.linkedin.com/in/nad-rotul-imaniyah-636a54326" target="_blank">
+        <img src="linkedin.jpg" alt="LinkedIn" width="22" height="22" style="vertical-align:middle; margin-right:6px; border-radius:4px;">
+        LinkedIn
+    </a>
+    <a href="mailto:nadrotulimaniyah@gmail.com">
+        <img src="gmail.jpg" alt="Gmail" width="22" height="22" style="vertical-align:middle; margin-right:6px; border-radius:4px;">
+        Gmail
+    </a>
+</div>
+
+    <p>© 2026 Nad Rotul Imaniyah</p>
+</div>
+
+<script>
+let currentIndex = 0;
+const slides = document.querySelectorAll(".slide");
+
+function startRead() {
+    document.getElementById("comicSection").style.display = "block";
+    window.scrollTo({
+        top: 600,
+        behavior: 'smooth'
+    });
+}
+
+function showSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
+}
+
+function nextSlide() {
+    currentIndex = (currentIndex + 1) % slides.length;
+    showSlide(currentIndex);
+}
+
+function prevSlide() {
+    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+    showSlide(currentIndex);
+}
+</script>
+
+</body>
+</html>
